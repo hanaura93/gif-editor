@@ -28,9 +28,9 @@
     --radius-sm: 6px;
     --radius-md: 8px;
     --radius-lg: 12px;
-    --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
-    --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
-    --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
     --transition: 150ms ease;
 }
 
@@ -40,7 +40,8 @@
     box-sizing: border-box;
 }
 
-html, body {
+html,
+body {
     width: 100%;
     height: 100%;
     overflow: hidden;
@@ -544,17 +545,68 @@ html, body {
    ================================ */
 
 @keyframes fadeIn {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 @keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.6; }
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
 }
 
 .fade-in {
     animation: fadeIn 0.3s ease;
+}
+
+/* Credits Bar */
+#credits-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 28px;
+    padding: 0 12px;
+    background: var(--bg-primary);
+    border-top: 1px solid var(--border-subtle);
+    flex-shrink: 0;
+}
+
+#credits-bar span,
+#credits-bar a {
+    font-size: 10px;
+    color: var(--text-muted);
+}
+
+#credits-bar strong {
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+.credit-separator {
+    opacity: 0.3;
+}
+
+.credit-link {
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+.credit-link:hover {
+    color: var(--accent);
 }
 
 /* Toast Notification */
